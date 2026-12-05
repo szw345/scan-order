@@ -1,0 +1,27 @@
+[project]
+name = "scan-order"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiofiles>=25.1.0",
+    "fastapi>=0.162.0",
+    "qrcode[pil]>=8.2",
+    "sqlalchemy>=2.1.6",
+    "uvicorn>=0.54.0",
+]
+
+[project.scripts]
+scan-order = "scan_order:main"
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "alembic>=1.20.1",
+    "httpx>=0.28.1",
+    "pytest>=9.2.0",
+]
