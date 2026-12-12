@@ -62,26 +62,28 @@
 1. 环境要求：git + uv（安装见 astral.sh/uv）
  
 2. 拿代码：终端运行
+```
 
 git clone https://github.com/szw345/scan-order.git 
 cd scan-order
 
+```
 3. 装依赖：
-
+```
 uv sync
-
+```
 4. 建库：
-
+```
  uv run alembic upgrade head
-
+```
 5. 往数据库添加数据：
-
+```
 uv run python -m scan_order.seed
-
+```
 6. 启动服务器：
-
+```
 uv run uvicorn scan_order:app --reload
-
+```
 7. 访问页面
 <br>
 点单页：
@@ -91,8 +93,9 @@ http://127.0.0.1:8000/
 http://127.0.0.1:8000/docs
 
 ## 运行测试：
+```
 uv run pytest -v
-
+```
 预期输出：3 passed
 
  
